@@ -6,7 +6,7 @@ import { FileExplorer } from './data-structures/FileExplorer';
 import { quizQuestions } from './quizzes/questions';
 
 type Module = 'Dashboard'|'Basic Concepts'|'Array'|'Linked List'|'Stack'|'Queue'|'Tree'|'Graph'|'Complexity Analysis'|'Real World Simulation'|'Quiz'|'About Project';
-const themes: Record<string,string> = {Array:'#4d83ff','Linked List':'#4671e8',Stack:'#22a678',Queue:'#17a6a0',Tree:'#e99a43',Graph:'#9b78ed'};
+const themes: Record<string,string> = {Array:'#3f6b9e','Linked List':'#5878a6',Stack:'#43826f',Queue:'#3f8585',Tree:'#ad7541',Graph:'#78689a'};
 const descriptions: Record<string,string> = {Array:'Elemen tersusun dalam indeks yang berdekatan.', 'Linked List':'Node saling terhubung melalui referensi.',Stack:'LIFO — data terakhir masuk, pertama keluar.',Queue:'FIFO — data pertama masuk, pertama keluar.',Tree:'Relasi hierarkis antara parent dan child.',Graph:'Simpul dan sisi membentuk hubungan yang fleksibel.'};
 const iconFor: Record<Module,string> = {'Dashboard':'⌂','Basic Concepts':'◈','Array':'▤','Linked List':'↔','Stack':'▥','Queue':'⇥','Tree':'⌘','Graph':'⌖','Complexity Analysis':'⌁','Real World Simulation':'◉','Quiz':'✓','About Project':'ⓘ'};
 const readProgress=()=>{try{return JSON.parse(localStorage.getItem('ds-progress')||'[]') as string[]}catch{return []}};
